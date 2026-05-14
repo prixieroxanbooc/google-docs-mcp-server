@@ -1,0 +1,10 @@
+{
+  "_comment": "Claude Code MCP server config. Apply with: claude mcp add --transport http google-drive https://drivemcp.googleapis.com/mcp/v1",
+  "_note": "Claude Code handles the OAuth browser flow automatically on first use.",
+  "mcpServers": {
+    "google-drive": {
+      "type": "http",
+      "url": "https://drivemcp.googleapis.com/mcp/v1"
+    }
+  }
+}
